@@ -1,5 +1,5 @@
 # Настройки БД с паролем — не загружать
-db.properties
+**/db.properties
 
 # IntelliJ IDEA
 .idea/
